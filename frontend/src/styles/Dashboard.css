@@ -1,0 +1,208 @@
+.dashboard-container {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stats-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+  text-align: center;
+  transition: transform 0.2s ;
+}
+
+.stats-card:hover {
+  transform: translateY(-5px);
+}
+
+.stats-card h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.stats-card p {
+  margin: 0;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.stats-card.total {
+  border-left: 4px solid #3498db;
+}
+
+.stats-card.submitted {
+  border-left: 4px solid #f39c12;
+}
+
+.stats-card.opened {
+  border-left: 4px solid #e74c3c;
+}
+
+.stats-card.inProgress {
+  border-left: 4px solid #2ecc71;
+}
+
+.stats-card.resolved {
+  border-left: 4px solid #9b59b6;
+}
+
+
+
+.visualization-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px,1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.viz-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+.bar-chart {
+  margin-top: 15px;
+}
+
+.chart-item {
+  margin-bottom: 10px;
+}
+
+.chart-label {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.chart-bar-container {
+  width: 100%;
+  background: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.chart-bar {
+  height: 25px;
+  border-radius: 4px;
+  position: relative;
+  transition: width 0.5s ease;
+}
+
+.chart-value {
+  position: absolute;
+  right: 5px;
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+  line-height: 23px;
+}
+
+.dotted-list {
+  margin-top: 15px;
+}
+
+.dotted-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.dotted-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.dotted-label {
+  flex: 1;
+  font-size: 14px;
+}
+
+.dotted-value {
+  font-weight: bold;
+}
+
+.percentage-chart {
+  display: flex;
+  height: 30px;
+  margin-top: 15px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.percentage-item {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+  transition: width 0.5s ease;
+}
+
+.percentage-label {
+  transform: rotate(90deg);
+  white-space: nowrap;
+}
+
+.percentage-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.item-legend {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+}
+
+.legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  margin-right: 5px;
+}
+
+.table-row {
+  display: flex;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.recent-issues {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.recent-issues table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.recent-issues th, .recent-issues td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.recent-issues tr:hover {
+  background-color: #f5f5f5;
+  cursor: pointer;
+}

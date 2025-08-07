@@ -1,0 +1,136 @@
+.issue-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  max-width: 400px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.issue-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.issue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.issue-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0;
+}
+
+.severity-tag {
+  padding: 0.3rem 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 12px;
+  color: white;
+  text-transform: capitalize;
+}
+
+.severity-tag.low {
+  background-color: #38a169;
+}
+
+.severity-tag.medium {
+  background-color: #d69e2e;
+}
+
+.severity-tag.high {
+  background-color: #e05e5e;
+}
+
+.severity-tag.critical {
+  background-color: #f30707;
+}
+
+.status-badge {
+  color: #c62828;
+  background-color: #ffebee;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 1.0  rem;
+  font-weight: 600;
+}
+
+.status-select.Resolved {
+  color: #38a169;
+}
+
+.issue-description {
+  font-size: 1rem;
+  color: #4a5568;
+  margin-bottom: 1rem;
+}
+
+.issue-meta {
+  font-size: 0.9rem;
+  color: #718096;
+  margin-bottom: 0.5rem;
+}
+
+.delete-button {
+  margin-top: 1rem;
+  padding: 0.6rem 1rem;
+  background: linear-gradient(to right, #96a6f1, #3c2f49);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.delete-button:hover {
+  background-color: #c53030;
+}
+
+
+.status-select {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #f7fafc;
+  color: #2d3748;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.status-select:hover {
+  border-color: #cbd5e0;
+}
+
+.status-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+.status-select option {
+  background-color: #ffffff;
+  color: #2d3748;
+  font-weight: 500;
+}
+
+
+.issue-image-container {
+  margin: 15px 0;
+  max-width: 100%;
+}
+
+.issue-image {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 4px;
+  object-fit: contain;
+}
