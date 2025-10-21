@@ -2,7 +2,7 @@
 
 A full-stack web application designed to empower citizens to report social issues in their communities. This platform provides a streamlined process for reporting problems, which are then managed and tracked by an administrative body.
 
-![Home page]<img width="1898" height="971" alt="Screenshot 2025-10-21 115106" src="https://github.com/user-attachments/assets/40489724-2b62-4224-80fb-2370eb3b6b4e" />
+<img width="1898" height="971" alt="Screenshot 2025-10-21 115106" src="https://github.com/user-attachments/assets/40489724-2b62-4224-80fb-2370eb3b6b4e" />
 
 
 
@@ -21,13 +21,13 @@ This application has two distinct user roles with different capabilities: **User
     * Image Upload for visual evidence.
  
 
-![Submitting Issue]<img width="1896" height="972" alt="Screenshot 2025-10-21 115143" src="https://github.com/user-attachments/assets/80d357d4-2da6-4fe4-9c73-56a206db8ca7" />
+<img width="1896" height="972" alt="Screenshot 2025-10-21 115143" src="https://github.com/user-attachments/assets/80d357d4-2da6-4fe4-9c73-56a206db8ca7" />
 
 
 
 * **View Issues**: A personal dashboard where a user can view the status and details of **only the issues they have reported**.
 
-![Viewing Issue]<img width="1901" height="791" alt="Screenshot 2025-10-21 120051" src="https://github.com/user-attachments/assets/10469482-6d84-4ae9-99e1-e74a9f8c4e42" />
+<img width="1901" height="791" alt="Screenshot 2025-10-21 120051" src="https://github.com/user-attachments/assets/10469482-6d84-4ae9-99e1-e74a9f8c4e42" />
 
 
 
@@ -35,7 +35,7 @@ This application has two distinct user roles with different capabilities: **User
 * **Logout**: Securely end the user session.
 
 
-![Dashboard]<img width="1910" height="966" alt="Screenshot 2025-10-21 115126" src="https://github.com/user-attachments/assets/4943f5b3-8e79-4386-90bf-32458fad0290" />
+<img width="1910" height="966" alt="Screenshot 2025-10-21 115126" src="https://github.com/user-attachments/assets/4943f5b3-8e79-4386-90bf-32458fad0290" />
 
 
 ### Admin Features
